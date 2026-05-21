@@ -1,16 +1,80 @@
-## Hi there 👋
+# 👋 Hey, I’m StackxCodex
 
-<!--
-**StackxCodex/StackxCodex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 AI Software Engineering Student | Python Developer | Creative Tech Builder
 
-Here are some ideas to get you started:
+I’m currently building skills in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐍 Python Development
+- 🤖 Artificial Intelligence
+- ⚙️ Automation Tools
+- 🎮 FiveM Development
+- 💻 Software Engineering
+- 🌐 Digital Product Creation
+
+---
+
+# 🔥 Current Goals
+
+- Master Python for AI Engineering
+- Build real-world AI projects
+- Create FiveM scripts & server tools
+- Launch digital products & tech resources
+- Grow as a developer and entrepreneur
+
+---
+
+# 🛠️ Tech Stack
+
+### Languages
+- Python
+- HTML
+- CSS
+- JavaScript *(learning)*
+
+### Tools & Platforms
+- GitHub
+- VS Code
+- Canva
+- Google Workspace
+- FiveM
+- Discord Development Tools
+
+---
+
+# 📂 Featured Projects
+
+## 🧠 AI Projects
+Learning and building beginner-to-advanced AI applications.
+
+## 🎮 FiveM Development
+Custom scripts, RP systems, and server resources.
+
+## ⚙️ Automation Tools
+Tools designed to improve workflows and productivity.
+
+## 🌐 Portfolio & Digital Products
+Creative tech resources, templates, and online products.
+
+---
+
+# 📈 2026 Developer Journey
+
+Currently focused on:
+- Daily coding practice
+- AI software engineering education
+- Building public projects
+- Expanding my GitHub portfolio
+
+---
+
+# 🤝 Connect With Me
+
+Coming soon:
+- Portfolio Website
+- LinkedIn
+- Digital Store
+- Developer Content
+
+---
+
+⭐ “Build consistently. Improve daily.”
